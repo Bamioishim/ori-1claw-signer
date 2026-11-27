@@ -19,7 +19,7 @@ type Status = {
 };
 
 const EXAMPLES: { label: string; text: string }[] = [
-  { label: "0.0001 ETH to burn · auto", text: "send 0.0001 ETH to 0x000000000000000000000000000000000000dEaD" },
+  { label: "0.00005 ETH to burn · auto", text: "send 0.00005 ETH to 0x000000000000000000000000000000000000dEaD" },
   { label: "0.0005 ETH to burn · needs approval", text: "pay 0.0005 ETH to burn" },
   { label: "0.002 ETH to burn · over cap", text: "send 0.002 ETH to 0x000000000000000000000000000000000000dEaD" },
 ];

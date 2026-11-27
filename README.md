@@ -33,6 +33,7 @@ Setup reuses the existing free-tier vault and agent when they are already there.
 
 - [Alchemy Base Sepolia faucet](https://www.alchemy.com/faucets/base-sepolia)
 - [QuickNode Base Sepolia faucet](https://faucet.quicknode.com/base/sepolia)
+- [VibeKast API](https://www.vibekast.xyz) (`POST /api/v2/faucet` with `{"wallet":"0x…"}`) — no login, about 0.0001 ETH. Use a send amount under that so gas still fits (the default auto example is 0.00005 ETH).
 
 5. Start the app:
 
@@ -42,7 +43,7 @@ npm run dev
 
 Open [http://localhost:3450](http://localhost:3450). Try:
 
-- `send 0.0001 ETH to 0x000000000000000000000000000000000000dEaD` — inside the default caps, so it can auto-sign once the wallet is funded.
+- `send 0.00005 ETH to 0x000000000000000000000000000000000000dEaD` — inside the default caps, so it can auto-sign once the wallet is funded.
 - `pay 0.0005 ETH to burn` — above the default 0.0002 ETH approval threshold, so it waits for a human.
 - `send 0.002 ETH to 0x0000…dEaD` — over the default 0.001 ETH per-transaction cap, so 1Claw (and this UI) deny it.
 
