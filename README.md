@@ -4,6 +4,10 @@ A spend-capped agent wallet in the spirit of [ORI](https://ori-preview.vercel.ap
 
 Built for the [1Claw Creator Contest](https://contest.1claw.co/) as a public, cloneable demo on **Base Sepolia only**. There is no mainnet path in this repo.
 
+## Live demo
+
+Public production app: [https://ori-1claw.vercel.app](https://ori-1claw.vercel.app) (Vercel project `ori-1claw`). Base Sepolia only. No custom domain.
+
 ## What 1Claw does here
 
 | 1Claw piece | How this app uses it |
