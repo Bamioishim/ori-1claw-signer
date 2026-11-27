@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+data/
+.vercel
+*.log
+.DS_Store
+notes/live-responses/
+
+notes/mobile-shots/
+notes/api-calls.log
+tsconfig.tsbuildinfo
